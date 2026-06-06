@@ -1,2 +1,9 @@
-# ToDoListV2
-A React ToDoList by applying vibe coding with Gemini
+## Run Locally
+
+**Prerequisites:**  Node.js
+
+
+1. Install dependencies:
+   `npm install`
+2. Run the app:
+   `npm run dev`

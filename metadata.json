@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow",
+  "description": "Une application élégante avec minuteur Pomodoro et gestionnaire de tâches pour la productivité.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
